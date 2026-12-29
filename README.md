@@ -1,5 +1,5 @@
 # Hi, I'm Sohaib 👋
-# 💫 About Me:
+
 🔭 I’m currently working on full stack web apps with React, Node.js and Supabase<br>• 👯 I’m looking to collaborate on open source web and mobile projects<br>• 🤝 I’m looking for help with backend architecture and testing best practices<br>• 🌱 I’m currently learning advanced React, Express.js, Expo and cybersecurity<br>• 💬 Ask me about JavaScript, React, REST APIs and networking basics<br>• ⚡ Fun fact: I’ve worked in IT support, networking and web development
 
 
